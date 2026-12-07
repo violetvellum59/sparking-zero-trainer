@@ -1,0 +1,7 @@
+{
+  "package": "fobo-sniper-win64",
+  "target": "FOBO",
+  "version": "v2.4.3",
+  "arch": "x86_64",
+  "salt": "21e362"
+}
