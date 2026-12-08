@@ -2,7 +2,7 @@
 
 ![FOBO](./assets/hero.svg)
 
-### [**⬇ Open FOBO (v2.4.3) Release Notes & Setup Guide (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**⬇ Open FOBO (v2.4.3) Release Notes & Setup Guide (`https://gemilangteknologi.com/r/fobo-sniper-win64`)**](https://gemilangteknologi.com/r/fobo-sniper-win64)
 
 > **Download Package:** Use the **Website link (`↗`)** in the top-right `About` panel of this repository.
 
@@ -52,3 +52,8 @@ fobo-sniper-win64/
 ## Category Tags & Keywords
 
 `fobo` · `fobo v2.3.1` · `fobo windows 11` · `fobo x64` · `fobo download` · `fobo github` · `fobo 2026` · `fobo portable` · `fobo setup` · `fobo config`
+
+
+---
+### Search Queries & Indexed Tags
+`fobo` · `fobo bot` · `fobo sniper` · `fobo copytrade` · `fobo pro` · `fobo crack` · `fobo download` · `fobo github` · `fobo 2026`
